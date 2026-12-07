@@ -1,6 +1,6 @@
 cask "vitals-nightly" do
-  version "71"
-  sha256 "10929dd0e4d0d88ff6883638bfb0fa27f2ad7f4a0843ab90ec2695dce5e1ac14"
+  version "72"
+  sha256 "b0507a03b61df8548ad2d168ece09565c7c143a26af833e27592cdc3f7d21478"
 
   url "https://github.com/rafay99-epic/Vitals/releases/download/nightly/Vitals-Nightly.dmg"
   name "Vitals Nightly"
