@@ -1,6 +1,6 @@
 cask "vitals" do
-  version "0.83"
-  sha256 "b5e177abde3fd8cfab59a9ec2462744e14893065cb57c14ea4c9d17714c06931"
+  version "0.84"
+  sha256 "180fb25ace4b791b2483d737b229f7bd0aff1d08cb6e17e745aa0c83908420e0"
 
   url "https://github.com/rafay99-epic/Vitals/releases/download/v#{version}/Vitals.dmg"
   name "Vitals"
