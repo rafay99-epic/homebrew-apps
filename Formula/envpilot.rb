@@ -1,9 +1,9 @@
 class Envpilot < Formula
   desc "Sync and manage environment variables from the terminal"
   homepage "https://www.envpilot.dev"
-  url "https://registry.npmjs.org/@envpilot/cli/-/cli-1.23.1.tgz"
-  version "1.23.1"
-  sha256 "894cc073a5b2137132af3eaef207d412ad5167aa61f49248e2754a1666cdd47f"
+  url "https://registry.npmjs.org/@envpilot/cli/-/cli-1.23.3.tgz"
+  version "1.23.3"
+  sha256 "2a9b633794ba287c399094b764b32771984cc959cdc6fb659da38bef4a19064e"
   license "UNLICENSED"
 
   depends_on "node"
