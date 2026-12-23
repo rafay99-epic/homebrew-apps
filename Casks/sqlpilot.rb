@@ -1,6 +1,6 @@
 cask "sqlpilot" do
-  version "0.3"
-  sha256 "4a28496a68a567e9e68bae77b76a99d5f389e4690e6dd1b9486f30e1d9da75a2"
+  version "0.4"
+  sha256 "03218d868ca9e9f576a2be699d2653f6b7b46e2a0428abd46e96f196bbf08204"
 
   url "https://github.com/rafay99-epic/sqlpilot/releases/download/v#{version}/SQLPilot.dmg"
   name "SQLPilot"
