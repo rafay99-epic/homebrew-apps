@@ -1,28 +1,28 @@
 class Envpilot < Formula
   desc "Sync and manage environment variables from the terminal"
   homepage "https://www.envpilot.dev"
-  version "1.26.0"
+  version "1.26.1"
   license "UNLICENSED"
 
   on_macos do
     on_arm do
-      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.0/envpilot-darwin-arm64.tar.gz"
-      sha256 "1a833300cbdbfa838930d0a24f559b90b55ad8646d40c7ed722841d75cf594be"
+      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.1/envpilot-darwin-arm64.tar.gz"
+      sha256 "b0f0d000c96d85855564422d83502df24cd05a98df2fad287f753f21d6aa7c15"
     end
     on_intel do
-      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.0/envpilot-darwin-x64.tar.gz"
-      sha256 "260915c9f00bca47d5c32cb2ad30efdb43435743f18735d3a6c57e416d6b97a8"
+      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.1/envpilot-darwin-x64.tar.gz"
+      sha256 "0f483651258aa68db1b86af2a05967c081fa142a1cd5283508331074570a3704"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.0/envpilot-linux-arm64.tar.gz"
-      sha256 "c2a98cae2a81a93a6e5f9c4e171355542c929ccda7d2ea64904081b1334d3c65"
+      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.1/envpilot-linux-arm64.tar.gz"
+      sha256 "f3947f4f9b34a314d1c55210c879f144cb4a531d9d1076bf4b5326c3cb2b83ad"
     end
     on_intel do
-      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.0/envpilot-linux-x64.tar.gz"
-      sha256 "619c46194ce95a35bd070ebf825fb76b1ca204946db5bbc3b6953b6f9c6800b1"
+      url "https://github.com/rafay99-epic/envpilot.dev/releases/download/cli-v1.26.1/envpilot-linux-x64.tar.gz"
+      sha256 "ad01309f2e3f8e3cb15011904c948f95dad0c5184d0590adc9d11394833fda26"
     end
   end
 
